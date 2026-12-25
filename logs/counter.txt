@@ -46884,3 +46884,13 @@ d95afa1b1ecc53d196da5a5d212097d8	2026/12/25 11:58:18	/	https://www.bing.com/	Moz
 5f923c7b4eb013ad1c3d4cbfb32ba005	2026/12/25 12:55:11	/periodika.htm		Mozilla/5.0 (compatible; Bytespider; https://zhanzhang.toutiao.com/) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.0.0 Safari/537.36	375,812,1	0
 a37c7551c13b91a73a9fa7cf3b367227	2026/12/25 13:54:41	/hledat.html		Mozilla/5.0 (compatible; Bytespider; https://zhanzhang.toutiao.com/) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.0.0 Safari/537.36	375,812,1	0
 11b34f5a71aeaf8afe7abc6c52db52c6	2026/12/25 13:59:28	/archiv.html		Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.4; +https://openai.com/gptbot)	800,600,1	153
+829cf99770cb877c974eef75dc5f8626	2026/12/25 15:37:16	/inform_vzdelavani.htm		Mozilla/5.0 (compatible; Baiduspider-render/2.0; +http://www.baidu.com/search/spider.html)	1600,1600,1	153
+ca21b29cb4e4d7a9ffdc2d5d7b3916a3	2026/12/25 16:29:27	/celetna.html		Mozilla/5.0 (compatible; Bytespider; https://zhanzhang.toutiao.com/) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.0.0 Safari/537.36	375,812,1	0
+db2e8a0f9ec73260b664bdb2b67ebba6	2026/12/25 17:08:28	/hledat.html		Mozilla/5.0 (compatible; Bytespider; https://zhanzhang.toutiao.com/) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.0.0 Safari/537.36	375,812,1	0
+c70fb0b54dac83593413b7b2265e43a3	2026/12/25 17:56:08	/eiz.htm		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	1536,864,1.25	0
+c70fb0b54dac83593413b7b2265e43a3	2026/12/25 17:56:40	/vypujcni_protokol.html	https://knihovna.pedf.cuni.cz/eiz.htm	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	1536,864,1.25	0
+fb82419f2a498465cd67f16363b19824	2026/12/25 19:14:43	/hledat.html		Mozilla/5.0 (compatible; Bytespider; https://zhanzhang.toutiao.com/) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.0.0 Safari/537.36	375,812,1	0
+4881e0e0adfaac7decebe23fb8803ad0	2026/12/25 19:23:19	/catalogues.html		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36	1280,1200,1	0
+8275602e1f2232e13f5b15a96784748b	2026/12/25 19:54:37	/	https://pedf.cuni.cz/	Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0	1920,1080,1	0
+8275602e1f2232e13f5b15a96784748b	2026/12/25 19:57:58	/	https://pedf.cuni.cz/	Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0	1920,1080,1	0
+abd616b1e7ca5ba38f78aeff646b72eb	2026/12/25 20:02:36	/inform_vzdelavani.htm	https://www.bing.com/	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0	1440,900,2	0
