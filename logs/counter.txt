@@ -47070,3 +47070,30 @@ c3600d9bff2366a788c18ac61416e218	2026/12/28 21:38:44	/biblio.html	https://knihov
 25f1898b81e1abf8cdcb83f9afc0548c	2026/12/28 23:57:02	/	https://www.google.com/	Mozilla/5.0 (iPad; CPU OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/451.3.1037362368 Mobile/15E148 Safari/604.1	820,1180,2	0
 11b34f5a71aeaf8afe7abc6c52db52c6	2026/12/29 00:49:29	/online_objednani.html		Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.4; +https://openai.com/gptbot)	800,600,1	153
 ba92021f7511f61b711d73ffa440b403	2026/12/29 01:29:57	/inform_vzdelavani.htm		Mozilla/5.0 (compatible; Baiduspider-render/2.0; +http://www.baidu.com/search/spider.html)	1600,1600,1	153
+5799dc2f2fcd58727f8a0ebb95c6dcea	2026/12/29 03:26:59	/study-room.html		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36	1280,1200,1	0
+299b4268cc5583543bd3bb472c623eab	2026/12/29 03:27:03	/prices.html		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36	1280,1200,1	0
+11b34f5a71aeaf8afe7abc6c52db52c6	2026/12/29 04:32:09	/handiscn_b.htm		Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.4; +https://openai.com/gptbot)	800,600,1	153
+fa0c1d0242c502a9ac521324f7447951	2026/12/29 07:20:23	/eiz-kg.html		Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36	375,812,1	0
+98b6914e5749cbaede8dfa744d52243a	2026/12/29 07:20:24	/eiz-kg.html		Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.0.0 Safari/537.36	375,812,1	0
+e139045eb19a8d1b3a29fc05bfa5cb79	2026/12/29 07:20:25	/eiz-kg.html		Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.0.0 Safari/537.36	375,812,1	0
+2aea7187105cb1aebc9d20a5c828d7fc	2026/12/29 07:38:43	/provozni_doba.htm	https://www.google.com/	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1	402,874,3	0
+72293a6207c8c0adf9b179338bf83f45	2026/12/29 08:03:34	/	https://pedf.cuni.cz/	Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0	1920,1080,1	0
+0c07021db4d2cfd010d9e9e1cf3a9cb1	2026/12/29 08:15:06	/inform_vzdelavani.htm		Mozilla/5.0 (compatible; Baiduspider-render/2.0; +http://www.baidu.com/search/spider.html)	1600,1600,1	153
+60aa58c64b92c2bf3796aca50b977063	2026/12/29 09:52:23	/		Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36	375,812,1	0
+dc855e83f77d53a2e7e2bd0ad09a7210	2026/12/29 09:55:21	/dohoda_o_vyp.htm		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36	375,812,1	0
+4ad02b00ccb66eb4ba287e915510e0ee	2026/12/29 10:03:11	/eiz-kg.html		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36	375,812,1	0
+04fa8e052ad8c7ed9cf1fd8ee22fa9ac	2026/12/29 10:03:11	/eiz-kg.html		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36	375,812,1	0
+c7726bcc70f90b8c0ddf77b4eee684a4	2026/12/29 10:03:13	/eiz-kg.html		Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36	375,812,1	0
+1d5e22c23dc45cd85abad0e5bc8cb103	2026/12/29 10:03:15	/eiz-kg.html		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36	375,812,1	0
+723c9c241c347dc7564194ab08f99cae	2026/12/29 10:03:24	/eiz-kg.html		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36	375,812,1	0
+3bb5e8bafc2d46dc061dd35c7d3abad7	2026/12/29 10:03:35	/eiz-kg.html		Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36	375,812,1	0
+6f4dbf66e8de0e654e7005efd4babade	2026/12/29 10:30:33	/		Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Mobile/15E148 Safari/604.1	1920,1080,1	0
+00f381fbfeba9a238cc0f016c063211f	2026/12/29 10:36:55	/	https://www.google.com/	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15	1470,956,2	0
+7f8ce08dcda2d343d5073a1ec7bcbbb2	2026/12/29 11:07:06	/		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36	1920,1080,1.100000023841858	0
+7f8ce08dcda2d343d5073a1ec7bcbbb2	2026/12/29 11:07:36	/hledat.html	https://knihovna.pedf.cuni.cz/	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36	1920,1080,1.100000023841858	0
+921aeef8a4b7bb37739df6be93c28e43	2026/12/29 11:13:11	/special-needs.html		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36	1280,1200,1	0
+7f8ce08dcda2d343d5073a1ec7bcbbb2	2026/12/29 11:17:25	/biblio.html	https://knihovna.pedf.cuni.cz/hledat.html	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36	1920,1080,1.100000023841858	0
+794bf816d43a45dcf0e1a233ef690886	2026/12/29 12:28:16	/prices.html		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36	1280,1200,1	0
+43b4abea0d97152876fd4fdc0325fa80	2026/12/29 13:17:39	/	https://www.google.com/	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Safari/605.1.15	1470,956,2	0
+11b34f5a71aeaf8afe7abc6c52db52c6	2026/12/29 13:59:17	/archiv.html		Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.4; +https://openai.com/gptbot)	800,600,1	153
+4c66b6ad6d89d105df040d46efeffbbc	2026/12/29 15:19:08	/clanky/pitter.html		Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36	1536,864,1.25	0
